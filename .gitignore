@@ -1,0 +1,6 @@
+/config/database.php
+/database/fortune_heights.sql
+/uploads/avatars/*
+!/uploads/avatars/.gitkeep
+/uploads/documents/*
+!/uploads/documents/.gitkeep
