@@ -1,5 +1,13 @@
 # Fortune Heights
 
+## Live application
+
+[Open the hosted application](https://fortune-heights.freehosting.dev)
+
+## Project report
+
+[Download the complete project report](docs/Fortune-Heights-Project-Report.docx)
+
 ## Local setup
 
 1. Set up PHP and MySQL, for example with XAMPP, and create a database named `fortune_heights`.
