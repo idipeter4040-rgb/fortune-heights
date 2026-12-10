@@ -6,7 +6,7 @@
 
 ## Project report
 
-[Download the complete project report](docs/Fortune-Heights-Project-Report.docx)
+[Download the complete project report](<complete project .docx>)
 
 ## Local setup
 
